@@ -10,5 +10,7 @@
 <note>
     <to>George</to>
     <from>Bob</from>
+    <heading>Meeting Cancellation</heading>
+    <date>2025-10-29</date>
     <body>Let's cancel our meeting</body>
 </note>
