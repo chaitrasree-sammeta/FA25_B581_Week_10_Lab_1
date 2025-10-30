@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE note [
+        <!ELEMENT note (to, from, heading, date, body)>
+        <!ELEMENT to (#PCDATA)>
+        <!ELEMENT from (#PCDATA)>
+        <!ELEMENT heading (#PCDATA)>
+        <!ELEMENT date (#PCDATA)>
+        <!ELEMENT body (#PCDATA)>
+        ]>
+<note>
+    <to>George</to>
+    <from>Bob</from>
+    <body>Let's cancel our meeting</body>
+</note>

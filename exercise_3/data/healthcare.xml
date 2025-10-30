@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!DOCTYPE record SYSTEM "healthcare.dtd">
+<record>
+    <patient>
+        <name>Chaitra</name>
+        <age>25</age>
+    </patient>
+    <observation>
+        <type>Blood Pressure</type>
+        <value>110/80</value>
+    </observation>
+    <observation>
+        <type>Temperature</type>
+        <value>98.6°F</value>
+    </observation>
+    <observation>
+        <type>Heart Rate</type>
+        <value>78 bpm</value>
+    </observation>
+</record>
